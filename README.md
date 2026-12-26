@@ -18,7 +18,7 @@ Add `https://searchconsoletool.com/api/mcp` as a remote MCP server. Your app ope
 }
 ```
 
-Gemini CLI uses `httpUrl` instead of `url`; see `gemini-extension.json`. Apps without OAuth can send an API key (dashboard, Settings, API access) as "Authorization: Bearer <key>".
+Gemini CLI uses `httpUrl` instead of `url`; see `gemini-extension.json`. Apps without OAuth can send an API key (dashboard, Settings, API access) as `Authorization: Bearer <key>`.
 
 ## Try
 
