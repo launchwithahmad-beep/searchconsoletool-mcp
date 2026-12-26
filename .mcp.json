@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "search-console-tool": {
+      "type": "http",
+      "url": "https://searchconsoletool.com/api/mcp"
+    }
+  }
+}
