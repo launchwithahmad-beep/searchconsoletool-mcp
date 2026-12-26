@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "search-console-tool",
+  "version": "1.0.0",
+  "description": "Google Search Console and Bing Webmaster Tools data, keyword research and page indexing for your own websites.",
+  "author": {
+    "name": "Codioo",
+    "url": "https://codioo.com"
+  },
+  "homepage": "https://searchconsoletool.com",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "google search console",
+    "bing webmaster tools",
+    "keyword research",
+    "indexing"
+  ]
+}

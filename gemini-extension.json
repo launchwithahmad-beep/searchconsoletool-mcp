@@ -1,0 +1,10 @@
+{
+  "name": "search-console-tool",
+  "version": "1.0.0",
+  "description": "Google Search Console and Bing Webmaster Tools data, keyword research and page indexing for your own websites.",
+  "mcpServers": {
+    "search-console-tool": {
+      "httpUrl": "https://searchconsoletool.com/api/mcp"
+    }
+  }
+}

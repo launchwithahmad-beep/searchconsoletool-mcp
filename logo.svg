@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 64 64" role="img" aria-labelledby="a-mark-title">
+  <title id="a-mark-title">Search Console Tool</title>
+  <path d="M46 38l10 13" stroke="#0FB5A6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="21" cy="26" r="15" fill="none" stroke="#7B3FE4" stroke-width="8"/>
+  <circle cx="39" cy="26" r="15" fill="none" stroke="#0FB5A6" stroke-width="8"/>
+  <path d="M21 11a15 15 0 0 1 13 7.5" fill="none" stroke="#7B3FE4" stroke-width="8"/>
+</svg>
